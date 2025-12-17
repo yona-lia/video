@@ -1,0 +1,10 @@
+:root {
+  --bg: #0b0d14;
+  --text: rgba(255,255,255,0.92);
+  --line: rgba(255,255,255,0.10);
+  --accent: #7a99ff;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+button, input, select { font: inherit; }

@@ -1,0 +1,81 @@
+############################
+# OS / System
+############################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+############################
+# Node / Frontend (Vue)
+############################
+node_modules/
+dist/
+dist_electron/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+############################
+# Python / Backend
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+############################
+# Environment variables
+############################
+.env
+.env.*
+.env.local
+.env.*.local
+
+############################
+# Runtime / App data
+############################
+*.log
+
+# 如果这些是运行时生成的数据，建议忽略
+media-backend/data/stories.json
+
+############################
+# Editor / IDE
+############################
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+############################
+# Build / Cache
+############################
+build/
+.cache/
+
+############################
+# Electron
+############################
+dist_electron/
+
+############################
+# Others
+############################
+.DS_Store
